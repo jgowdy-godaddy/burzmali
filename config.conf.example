@@ -1,0 +1,16 @@
+# Burzmali Configuration Example
+# Copy to /etc/burzmali/config.conf on target system
+
+# Signal notifications (requires signal-cli)
+ENABLE_SIGNAL="false"
+SIGNAL_NUMBER="+16198803000"
+SIGNAL_ADMIN="+16197721062"
+
+# Monitoring intervals
+CHECK_INTERVAL=1
+
+# Responsiveness thresholds (milliseconds)
+SCHEDULER_THRESHOLD_MS=100
+DISK_THRESHOLD_MS=50
+NETWORK_THRESHOLD_MS=20
+TIMER_VARIANCE_THRESHOLD_MS=50

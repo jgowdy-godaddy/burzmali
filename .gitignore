@@ -1,0 +1,5 @@
+*.log
+state/
+history/
+*.json
+.DS_Store
